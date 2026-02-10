@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Instagram - profile</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 16px;
+        color: black;
+        background-color: whitesmoke;
+      }
+      .wrapper {
+        width: 100%;
+      }
+      .nav {
+        display: flex;
+        justify-content: space-between;
+        padding: 1rem;
+      }
+      .nav img {
+        width: 1.5rem;
+      }
+      .back-icon img {
+        width: 1.2rem;
+      }
+      .nav .left {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+      }
+      .nav .username {
+        font-weight: bold;
+      }
+      .nav .right {
+        display: flex;
+        gap: 1rem;
+      }
+
+      main {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+      }
+      .user-card {
+        display: flex;
+        flex-direction: column;
+        padding: 0rem 1rem;
+        gap: 1rem;
+      }
+      .user {
+        display: flex;
+        gap: 2rem;
+      }
+      .profile-pic img {
+        width: 50px;
+        border-radius: 50%;
+      }
+      .profile {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        font-weight: bold;
+      }
+      .profile-status {
+        font-size: 0.8rem;
+        display: flex;
+        gap: 2rem;
+      }
+      .status {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: start;
+      }
+      .user-bio {
+        font-size: 0.8rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+      }
+      .action-btns img {
+        width: 1rem;
+      }
+      .action-btns {
+        display: flex;
+        flex-direction: row;
+        gap: 1rem;
+        align-items: center;
+      }
+      .following-btn,
+      .message-btn {
+        flex-grow: 1;
+        padding: 0.4rem 1.5rem;
+        border-radius: 0.5rem;
+        border: none;
+        background-color: rgba(166, 166, 166, 0.319);
+        font-weight: bold;
+      }
+      .highlights {
+        display: flex;
+        gap: 1.2rem;
+        padding: 0rem 1rem;
+        flex-wrap: wrap;
+      }
+      .highlight-card {
+        display: flex;
+        flex-direction: column;
+        gap: 0.6rem;
+        align-items: center;
+      }
+      .highlight-card span {
+        font-size: 0.8rem;
+        font-weight: bold;
+      }
+      .highlight {
+        width: 3rem;
+        height: 3rem;
+        border-radius: 50%;
+      }
+      .highlight img {
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+      }
+      .add-highlight {
+        width: 3rem;
+        height: 3rem;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: rgba(166, 166, 166, 0.319);
+      }
+      .add-highlight img {
+        width: 1.5rem;
+      }
+      .posts {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0.5rem;
+        padding: 0rem 1rem;
+      }
+      .posts img {
+        width: 100%;
+        aspect-ratio: 1/1;
+        object-fit: cover;
+        border-radius: 0.2rem;
+      }
+      footer{
+        height: 50vh;
+      }
+      @media (min-width: 720px) {
+       
+        .action-btns {
+          max-width: 720px;
+        }
+        .wrapper{
+          padding-left: 4rem;
+          padding-right: 4rem;
+        }
+        .posts {
+          display: grid;
+          grid-template-columns: repeat(4, 1fr);
+          gap: 0.5rem;
+        }
+        .user{
+          font-size: 1.2rem;
+        }
+        .profile-status{
+          font-size: 1rem;
+        }
+        .user-bio{
+          font-size: 0.9rem;
+        }
+      }
+      @media (min-width: 1024px){
+        .wrapper{
+          padding-left: 8rem;
+          padding-right: 8rem;
+        }
+        .user{
+          font-size: 1.5rem;
+        }
+        .profile-status{
+          font-size: 1rem;
+        }
+        .user-bio{
+          font-size: 0.9rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- navbar  -->
+      <header class="nav">
+        <div class="left">
+          <div class="back-icon">
+            <img src="/images/back.-icon.png" alt="" />
+          </div>
+          <div class="username">@farhan.ali.bhat</div>
+        </div>
+        <div class="right">
+          <div class="notify"><img src="images/bell.png" alt="" /></div>
+          <div class="more-btn"><img src="images/more.png" alt="" /></div>
+        </div>
+      </header>
+
+      <!-- main section  -->
+      <main>
+        <section class="user-card">
+          <div class="user">
+            <div class="profile-pic"><img src="images/meee.jpeg" alt="" /></div>
+            <div class="profile">
+              <div class="name">Farhan Ali Bhat</div>
+              <div class="profile-status">
+                <div class="status">
+                  <span>1.2k</span>
+                  <span>Followers</span>
+                </div>
+                <div class="status">
+                  <span>313</span>
+                  <span>Following</span>
+                </div>
+                <div class="status">
+                  <span>7</span>
+                  <span>Post</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="user-bio">
+            <p>
+              Connect to me on original insta page to know more about me. This
+              page is a demo UI page created for practicing css.
+            </p>
+            <a href="#">ifarhan.com</a>
+          </div>
+          <div class="action-btns">
+            <button class="following-btn">Following</button>
+            <button class="message-btn">Message</button>
+            <span><img src="images/setting.png" alt="" /></span>
+          </div>
+        </section>
+        <section class="highlights">
+          <div class="highlight-card">
+            <div class="highlight"><img src="images/travel.jpg" alt="" /></div>
+            <span>travel</span>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight"><img src="images/reading.jpg" alt="" /></div>
+            <span>Reading</span>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight"><img src="images/code.jpg" alt="" /></div>
+            <span>Reading</span>
+          </div>
+          <div class="highlight-card">
+            <div class="add-highlight">
+              <img src="images/plus.png" alt="" />
+            </div>
+            <span>New</span>
+          </div>
+        </section>
+        <section class="posts">
+          <img src="images/post4.jpg" alt="" />
+          <img src="images/post2.jpg" alt="" />
+          <img src="images/post1.jpg" alt="" />
+          <img src="images/post3.jpg" alt="" />
+          <img src="images/post1.jpg" alt="" />
+          <img src="images/post2.jpg" alt="" />
+          <img src="images/post4.jpg" alt="" />
+        </section>
+      </main>
+      <!-- footer -->
+      <footer></footer>
+    </div>
+  </body>
+</html>
