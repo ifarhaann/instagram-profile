@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+    }
+    body{
+      background-color: rgb(255, 255, 255);
+      color: rgb(0, 0, 0);
+      font-family: Arial, Helvetica, sans-serif;
+      
+    }
+      .nav{
+        position: fixed;
+        top: 0;
+        width: 100%;
+        padding: 25px 200px;
+        background-color: #fff;
+        box-shadow: 2px 1px 2px #eee;
+        box-sizing: border-box;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        
+      }
+      .nav img{
+        width: 150px;
+      }
+      .options{
+        display: flex;
+        gap: 35px;
+        font-size: 15px;
+        align-items: center;
+        color: #6e6e6e;
+      } 
+      #menu{
+        width: 22px;
+      }
+      
+      .container{
+        margin-top: 8em;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 3em;
+      }
+      .banner-container{
+        width: 800px;
+      }
+      .title-container{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        line-height: 2.5em;
+        width: 80%;
+      }
+      .title{
+        color: rgba(50, 50, 50, 0.864);
+        font-size: 1.8em;
+        font-weight: 500;
+
+      }
+      .subtitle{
+        color: rgba(50, 50, 50, 0.864);
+        font-size: 1.2em;
+        font-weight: 500;
+      }
+      .discription{
+        color: #676767af;
+        font-size: 1.4em;
+        font-weight: 400;
+        margin-bottom: 2em;
+      }
+      .subdiscription{
+        color: #676767af;
+        font-size: 1em;
+        font-weight: 400;
+      }
+      .signUp-btn{
+        border: none;
+        background-color: rgb(56, 126, 209);
+        color: white;
+        border-radius: 3px;
+        font-weight: 500;
+        padding: 10px 30px;
+        font-size: 20px;
+      }
+      .signUp-btn:hover{
+        background-color: rgb(18, 18, 18);
+      }
+
+      .container2{
+        display: flex;
+        justify-content: space-between;
+        padding: 30px 200px;
+        margin-top: 6em;
+        
+
+      }
+      .left-content {
+       display: flex;
+       flex-direction: column;
+       gap: 2em;
+       line-height: 1.8em;
+       width: 80%;
+       
+      }
+      .container2 img{
+        width: 600px;
+      }
+      
+     
+      @media (max-width: 1200px){
+        .nav{
+          justify-content: space-between;
+          padding: 20px 60px;
+        }
+        .links{
+          display: none;
+        }
+        #menu{
+          display: inline;
+        }
+        .container img{
+          max-width: 400px;
+        }
+        .title-container{
+          flex-wrap: wrap;
+          max-width: 400px;
+          padding: 0px 20px;
+          gap: 1em;
+        }
+       .discription{
+        font-size: 1em;
+        text-align: center;
+        line-height: 1.6em;
+       }
+        .container2{
+          flex-wrap: wrap;
+          flex-direction: column;
+          padding: 10px 50px;
+          justify-content: center;
+          align-items: center;
+        }
+        .container2 img{
+          width: 450px;
+        }
+      }
+
+  </style>
+</head>
+<body>
+  <div class="nav">
+    <div><img src="assets/zerodha_logo.svg" alt="logo"></div>
+    <div class="options">
+      <span class="links">Signup</span>
+      <span class="links">About</span>
+      <span class="links">Products</span>
+      <span class="links">Pricing</span>
+      <span class="links">Support</span>
+      <span><img src="assets/hamburger.png" alt="menu" id="menu"></span>
+    </div>
+  </div>
+  <div class="container">
+      <div class="banner-container"><img src="/assets/photo.png" alt="main" width="800px"></div>
+      <div class="title-container">
+        <p class="title">Invest in everything</p>
+        <p class="discription">Online platform to invest in stocks, derivatives, mutual funds, ETFs, bonds, and more.</p>
+        <button class="signUp-btn">Sign up for free</button>
+      </div>
+  </div>
+  <div class="container2">
+    <div class="left-content">
+      <p class="subtitle">Trust with confidence</p>
+      <div>
+        <p class="subtitle">Customer-first always</p>
+        <p class="subdiscription">That's why 1.6+ crore customers trust Zerodha with ~ ₹6 lakh crores of equity investments, making us India’s largest broker; contributing to 15% of daily retail exchange volumes in India.</p>
+      </div>
+       <div>
+        <p class="subtitle">No spam or gimmicks</p>
+        <p class="subdiscription">No gimmicks, spam, "gamification", or annoying push notifications. High quality apps that you use at your pace, the way you like. Our philosophies.</p>
+      </div>
+       <div>
+        <p class="subtitle">The Zerodha universe</p>
+        <p class="subdiscription">Not just an app, but a whole ecosystem. Our investments in 30+ fintech startups offer you tailored services specific to your needs.</p>
+      </div>
+       <div>
+        <p class="subtitle">Do better with money</p>
+        <p class="subdiscription">With initiatives like Nudge and Kill Switch, we don't just facilitate transactions, but actively help you do better with your money.</p>
+      </div>
+    </div>
+    <div><img src="assets/photo2.png" alt=""></div>
+  </div>
+</body>
+</html>
